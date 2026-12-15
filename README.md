@@ -55,6 +55,10 @@
   <img src="https://raw.githubusercontent.com/pnagasaisamith/pnagasaisamith/output/snake-dark.svg" alt="Contribution snake" />
 </div>
 
+### 🎧 Also shipping
+
+**[Sammy Buds AI](https://github.com/pnagasaisamith/sammy-buds-ai)** is an open-source Android companion for the realme Buds T310: noise control, EQ, gestures and a sound lab, with every earbud write verified by read-back on real hardware. Kotlin, Compose, a tested protocol codec and an audio DSP engine.
+
 ### 🧰 Claude Code skills I use
 
 A curated list of the agent skills I work with, with credit to their authors: **[awesome-claude-skills](https://github.com/pnagasaisamith/awesome-claude-skills)**.
